@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portfolio-hazel-nine-27.vercel.app/sitemap.xml

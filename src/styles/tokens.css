@@ -1,0 +1,43 @@
+:root {
+  /* Colour */
+  --bg: #0c0a08;
+  --bg-2: #14110d;
+  --text: #f2ece0;
+  --muted: #b2a99a;
+  --faint: #7e7767;
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.18);
+  --glass: rgba(255, 255, 255, 0.045);
+  --glass-strong: rgba(255, 255, 255, 0.08);
+
+  /* Neon accents */
+  --cyan: #ffb224;
+  --violet: #ff7a2f;
+  --magenta: #e8553d;
+  --lime: #ffd27a;
+  --grad: linear-gradient(110deg, var(--cyan) 0%, var(--violet) 100%);
+  --grad-soft: linear-gradient(120deg, rgba(255, 178, 36, 0.16), rgba(255, 122, 47, 0.16));
+
+  /* Type */
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+
+  /* Layout */
+  --container: 1180px;
+  --gutter: clamp(18px, 4.5vw, 40px);
+  --radius: 22px;
+  --radius-sm: 14px;
+  --section-y: clamp(72px, 10vw, 128px);
+  --nav-h: 76px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Live values written by JS */
+  --scroll: 0;
+  --scroll-y: 0px;
+  --cx: 50vw;
+  --cy: 30vh;
+}
